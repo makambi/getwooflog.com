@@ -309,6 +309,9 @@ footer.site a:hover { color: var(--brand); }
   background: var(--bg);
 }
 
+/* An odd last card spans the row, so the two-column grid has no empty cell. */
+.feature:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
 .feature h2 {
   margin: 0 0 8px;
   font-size: 17px;

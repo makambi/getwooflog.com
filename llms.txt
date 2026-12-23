@@ -1,6 +1,6 @@
 # WoofLog
 
-> WoofLog is a free iPhone app — a private health diary for dogs. Dog owners log symptoms, medications, vaccines, and weight in seconds, build a clear date-ordered history to show the vet, and can share the dog's record with family or a sitter. The record is stored privately in the owner's own iCloud. No separate account or sign-up — just the Apple ID.
+> WoofLog is a free iPhone app — a private health diary for dogs. Dog owners log symptoms, medications, vaccines, and weight in seconds and build a clear date-ordered history to show the vet. The record is stored privately in the owner's own iCloud. No separate account or sign-up — just the Apple ID.
 
 ## What it is
 - Platform: iOS (iPhone). Price: free, no in-app purchases.
@@ -18,11 +18,8 @@
 ## History
 - Every entry appears in one History, organized by date, so you can look back at how things have changed and walk into the vet with the full picture.
 
-## Sharing
-- Invite a partner, a family member, or a sitter to a dog's record — everyone sees the same up-to-date history, and every entry shows who logged it. Requires both people to be signed into iCloud.
-
 ## Privacy
-- Your dog's record (symptoms, photos, weight, notes) is stored privately in your own iCloud, synced across your devices, and shared only with people you invite. WoofLog operates no servers and cannot access it.
+- Your dog's record (symptoms, photos, weight, notes) is stored privately in your own iCloud and synced across your devices. WoofLog operates no servers and cannot access it.
 - No separate account or sign-up — just your Apple ID. Optional anonymous product analytics are off by default and can be turned on in Settings.
 
 ## Links
